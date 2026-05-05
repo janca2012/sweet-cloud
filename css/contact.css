@@ -1,0 +1,42 @@
+.contact-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.contact-form,
+.map-placeholder {
+  background-color: var(--white);
+  padding: 1.5rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.form-group {
+  display: grid;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+input,
+select,
+textarea {
+  border: 2px solid var(--border);
+  border-radius: 15px;
+  padding: 0.8rem;
+  background-color: var(--accent);
+}
+
+textarea {
+  resize: vertical;
+}
+
+.map-placeholder {
+  min-height: 300px;
+  background-color: var(--secondary);
+}
+
+@media (min-width: 800px) {
+  .contact-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}

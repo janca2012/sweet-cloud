@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop | Sweet Cloud</title>
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/general.css">
+  <link rel="stylesheet" href="css/shop.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="index.html" class="logo-container">
+      <img src="assets/logo/logo.png" alt="Sweet Cloud logo" class="logo-img">
+      <span class="logo-text">Sweet Cloud</span>
+    </a>
+
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="shop-layout">
+    <section class="products-section">
+      <h1>Onze glutenvrije producten</h1>
+      <div id="shop-items" class="shop-items"></div>
+    </section>
+
+    <aside class="side-panel">
+      <h2>Winkelmandje 🛒</h2>
+      <ul id="cart-list"></ul>
+
+      <p>
+        <strong>Totaal:</strong>
+        <span id="cart-total">€0,00</span>
+      </p>
+
+      <button class="button checkout-btn">Afrekenen</button>
+
+      <hr>
+
+      <h2>Wishlist 💖</h2>
+      <ul id="wishlist-list"></ul>
+
+      <p>
+        <strong>Totaal:</strong>
+        <span id="wishlist-total">€0,00</span>
+      </p>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Sweet Cloud - Glutenvrije bakkerij</p>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/shop.js"></script>
+</body>
+</html>

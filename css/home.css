@@ -1,0 +1,78 @@
+.home-layout {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.hero {
+  background-color: var(--white);
+  padding: 1.5rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.bestsellers {
+  display: grid;
+  gap: 1rem;
+}
+
+.product-background {
+  min-height: 220px;
+  display: flex;
+  align-items: end;
+  background-size: cover;
+  background-position: center;
+}
+
+.product-background .card-content {
+  width: 100%;
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+.cupcake-card {
+  background-image: url("../assets/images/chocolade-cupcake.jpg");
+}
+
+.taart-card {
+  background-image: url("../assets/images/aardbeientaart.jpg");
+}
+
+.macaron-card {
+  background-image: url("../assets/images/macarons.jpg");
+}
+
+.author-card {
+  margin-top: 4rem;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.author-card img {
+  width: 130px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 6px solid var(--secondary);
+  margin: -4rem auto 1rem;
+}
+
+@media (min-width: 900px) {
+  .home-layout {
+    grid-template-columns: 1fr 1.2fr;
+    align-items: start;
+  }
+
+  .bestsellers {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .author-card {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    text-align: left;
+  }
+
+  .author-card img {
+    margin: 0;
+  }
+}
